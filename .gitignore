@@ -13,7 +13,6 @@ venv/
 .env/
 
 # Model artifacts (large files)
-model/*.pkl
 model/*.onnx
 model/*.tflite
 
